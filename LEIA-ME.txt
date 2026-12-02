@@ -1,0 +1,24 @@
+PROJETO FINAL - BANCO DE DADOS I
+Tema: Locadora de Games
+Aluno: Tiago dos Reis Mendes
+
+1. AMBIENTE UTILIZADO
+- SGBD: PostgreSQL (Supabase)
+- Ferramenta cliente: Supabase Studio (SQL Editor e Table Editor)
+
+2. CRIAÇÃO E CONEXÃO AO BANCO
+- No Supabase: criar um projeto e abrir o SQL Editor (schema public).
+- Em PostgreSQL local (psql/pgAdmin): criar o banco (CREATE DATABASE locadora_games;) e conectar a ele (\c locadora_games).
+
+3. ORDEM DE EXECUÇÃO DOS SCRIPTS
+1) 01_estrutura.sql   - cria as tabelas, chaves e restrições iniciais.
+2) 02_alteracoes.sql  - aplica as alterações estruturais com ALTER TABLE (rodar uma única vez).
+3) 03_dados.sql       - insere a carga inicial de dados fictícios.
+4) 04_consultas.sql   - executa as 12 consultas DQL (Q01 a Q12).
+5) 05_manipulacao.sql - executa os UPDATEs e DELETEs com consultas de conferência.
+6) 06_testes_integridade.sql - rodar cada teste individualmente (geram erro proposital).
+
+Obs: 99_limpeza.sql não faz parte da execução normal (script opcional e destrutivo para ambiente de testes).
+
+4. COMO REINICIAR O PROJETO
+- Em ambiente de testes, executar 99_limpeza.sql para remover as tabelas na ordem correta (DROP TABLE ... RESTRICT) e depois rodar novamente 01_estrutura.sql, 02_alteracoes.sql e 03_dados.sql.
