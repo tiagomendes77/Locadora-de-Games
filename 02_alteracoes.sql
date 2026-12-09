@@ -1,4 +1,4 @@
-                                     
+                                                  -- LocadoraGames - 02_alteracoes.sql
 --1: restringe os tipos de produto aos valores permitidos.
 ALTER TABLE produto
 ADD CONSTRAINT ck_produto_tipo
