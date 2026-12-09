@@ -1,6 +1,3 @@
--- LocadoraGames - 04_consultas.sql
--- Execute depois de 01_estrutura.sql, 02_alteracoes.sql e 03_dados.sql.
--- Estas consultas representam o estado inicial da carga de dados.
 
 -- Q01 - Quais clientes estao cadastrados e quais sao seus dados de contato?
 -- Filtros: comparacao e ILIKE.
